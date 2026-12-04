@@ -1,0 +1,6 @@
+{
+  "name": "Ecosphere — BI & CRM Hardware",
+  "description": "Plataforma corporativa unificada de Business Intelligence, CRM, ERP, catálogo Smart Bin IA, checkout ético y mantenimiento predictivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
